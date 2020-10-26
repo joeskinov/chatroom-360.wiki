@@ -17,13 +17,13 @@ NodeJS: https://nodejs.org/en/download/
 
 Once NodeJs is installed, you'll need to install React 360 CLI by running the following command in your terminal.
 
-npm install -g react-360-cli
+@npm install -g react-360-cli
 
 React 360 CLI lets you create and manage your React 360 projects.
 
 Now that you've installed React 360 CLI, you can create the folder directory and all necessary files to run the project by executing the following command
 
-react-360 init Chatroom-360
+@react-360 init Chatroom-360
 
 Note that chatroom360 is our project name.
 All the generated files and folders are as shown below
@@ -31,7 +31,7 @@ All the generated files and folders are as shown below
 
 Enter the project to execute the generated code by running the following command.
 
-cd Chatroom-360 && npm start Chatroom-360
+@cd Chatroom-360 && npm start Chatroom-360
 
 After this step, your program will be running on port 8081(unless specified otherwise in the terminal) and can be visualized in your browser as shown below.
     @image
